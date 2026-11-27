@@ -1,0 +1,21 @@
+
+fastapi
+uvicorn[standard]
+streamlit
+opencv-python-headless
+numpy
+pandas
+python-dotenv
+pydantic
+sqlalchemy
+psycopg[binary]
+pgvector
+sentence-transformers
+langgraph
+google-genai
+python-multipart
+pytest
+requests
+httpx
+ollama
+ultralytics lap
